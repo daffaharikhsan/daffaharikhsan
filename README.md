@@ -57,6 +57,18 @@
 
 Also in the toolbox: REST API · UI/UX · Prototyping · Responsive Design · [GitHub](https://github.com) · [Vercel](https://vercel.com) · Problem Solving
 
+## 🎧 What's playing while I code
+
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31oawlmnabticb3f3zh6iufeyjru&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false" alt="Daffa's Spotify now playing" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Good code needs a good soundtrack. Judge my taste freely 🎶</sub>
+</p>
+
 ## 🐍 Watch my contributions get eaten
 
 <p align="center">

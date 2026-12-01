@@ -57,8 +57,11 @@
 
 Also in the toolbox: REST API · UI/UX · Prototyping · Responsive Design · [GitHub](https://github.com) · [Vercel](https://vercel.com) · Problem Solving
 
-## 🔥 Keeping the streak alive
+## 🐍 Watch my contributions get eaten
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=daffaharikhsan" alt="Daffa's GitHub streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daffaharikhsan/daffaharikhsan/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/daffaharikhsan/daffaharikhsan/output/snake.svg" alt="Snake eating Daffa's contributions" />
+  </picture>
 </p>

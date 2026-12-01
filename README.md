@@ -116,31 +116,12 @@ Also in the toolbox: REST API · UI/UX · Prototyping · Responsive Design · [G
 
 Also in the toolbox: REST API · UI/UX · Prototyping · Responsive Design · [GitHub](https://github.com) · [Vercel](https://vercel.com) · Problem Solving
 
-## 🎧 What's playing while I code
-
-<p align="left">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31oawlmnabticb3f3zh6iufeyjru&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31oawlmnabticb3f3zh6iufeyjru&cover_image=true&theme=spotify-embed&show_offline=false&background_color=000000&interchange=false&profanity=false&hide_remaster=false&bar_color=4bec83&bar_color_cover=true&mode=light" alt="Daffa's Spotify now playing" />
-  </a>
-</p>
-
-<p align="left">
-  <sub>Good code needs a good soundtrack. Judge my taste freely 🎶</sub>
-</p>
 
 **What I actually write**
 <p align="left">
   <img src="https://raw.githubusercontent.com/daffaharikhsan/daffaharikhsan/output/langs.svg" alt="Daffa's most used languages" />
 </p>
 <sub>Straight from my repos, refreshed every day.</sub>
-## 🐍 Watch my contributions get eaten
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daffaharikhsan/daffaharikhsan/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/daffaharikhsan/daffaharikhsan/output/snake.svg" alt="Snake eating Daffa's contributions" />
-  </picture>
-</p>
 
 
 ## 🎧 What's playing while I code

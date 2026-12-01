@@ -7,7 +7,6 @@
 
 <p align="center">
   <a href="https://www.daffaharikhsan.com/">🌐 Portfolio</a> ·
-  <a href="https://drive.google.com/drive/folders/1244VObg6Gu3XBwyXmmE2GOEF_UDYlu5c?usp=drive_link">📄 Resume</a> ·
   <a href="https://linkedin.com/in/daffa-harikhsan-26sep04">💼 LinkedIn</a> ·
   <a href="https://instagram.com/daffaharikhsan_">📸 Instagram</a> ·
   <a href="mailto:hello@daffaharikhsan.com">✉️ Email</a>

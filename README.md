@@ -21,8 +21,6 @@
 - 🎨 I come from a UI/UX background, so I care about how things work *and* how they feel.
 - 📸 Photography and videography are my happy place. Give me a camera and I'm good.
 - 📈 Finance nerd in the making. I like seeing how tech can help people make smarter money decisions.
-- 🏢 Currently at **Yamani United Group**.
-- 🌐 I speak English and Mandarin (still leveling that one up).
 - 💬 Got a fun idea or just want to chat? Hit me up. I'm always asking "what if this could be simpler?"
 
 ## 🧰 What I work with

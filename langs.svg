@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="165" viewBox="0 0 350 165" role="img" aria-labelledby="title">
+  <title id="title">Most Used Languages</title>
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .lang { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" width="349" height="164" fill="#1a1b27"/>
+  <text x="25" y="35" class="header">Most Used Languages</text>
+  <g transform="translate(25,55)">
+    <mask id="round"><rect width="300" height="8" rx="5" fill="white"/></mask>
+    <g mask="url(#round)"><rect x="0.00" y="0" width="226.55" height="8" fill="#3178c6"/><rect x="226.55" y="0" width="23.66" height="8" fill="#f34b7d"/><rect x="250.21" y="0" width="18.24" height="8" fill="#DA3434"/><rect x="268.45" y="0" width="13.33" height="8" fill="#00B4AB"/><rect x="281.78" y="0" width="12.27" height="8" fill="#f1e05a"/><rect x="294.06" y="0" width="5.94" height="8" fill="#336790"/></g>
+  </g>
+  <g transform="translate(25,80)"><g transform="translate(0,0)"><circle cx="5" cy="6" r="5" fill="#3178c6"/><text x="15" y="10" class="lang">TypeScript 75.52%</text></g><g transform="translate(165,0)"><circle cx="5" cy="6" r="5" fill="#f34b7d"/><text x="15" y="10" class="lang">C++ 7.89%</text></g><g transform="translate(0,25)"><circle cx="5" cy="6" r="5" fill="#DA3434"/><text x="15" y="10" class="lang">CMake 6.08%</text></g><g transform="translate(165,25)"><circle cx="5" cy="6" r="5" fill="#00B4AB"/><text x="15" y="10" class="lang">Dart 4.44%</text></g><g transform="translate(0,50)"><circle cx="5" cy="6" r="5" fill="#f1e05a"/><text x="15" y="10" class="lang">JavaScript 4.09%</text></g><g transform="translate(165,50)"><circle cx="5" cy="6" r="5" fill="#336790"/><text x="15" y="10" class="lang">PLpgSQL 1.98%</text></g></g>
+</svg>
